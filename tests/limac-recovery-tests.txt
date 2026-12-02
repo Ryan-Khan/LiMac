@@ -1,0 +1,34 @@
+test_absolute (__main__.self_test.<locals>.T.test_absolute) ... ok
+test_complete_replacement (__main__.self_test.<locals>.T.test_complete_replacement) ... ok
+test_extensions (__main__.self_test.<locals>.T.test_extensions) ... ok
+test_good_archive (__main__.self_test.<locals>.T.test_good_archive) ... ok
+test_guard_syntax_and_behavior (__main__.self_test.<locals>.T.test_guard_syntax_and_behavior) ... ok
+test_idempotent_arrays (__main__.self_test.<locals>.T.test_idempotent_arrays) ... ok
+test_missing_file (__main__.self_test.<locals>.T.test_missing_file) ... ok
+test_mock_failed_install_rollback (__main__.self_test.<locals>.T.test_mock_failed_install_rollback) ... ScreenToSpace schema keys: place-next-to-current
+Backup: /tmp/tmpbzwzvl_c/state/backup-xxro9_fh
+Install interrupted; attempting automatic rollback.
+ok
+test_mock_install_and_undo (__main__.self_test.<locals>.T.test_mock_install_and_undo) ... Restored backup: /tmp/tmpbzwzvl_c/state/backup-xxro9_fh — log out and back in.
+ScreenToSpace schema keys: place-next-to-current
+Backup: /tmp/tmp_dmtu9or/state/backup-qe1jr9um
+ok
+test_new_install (__main__.self_test.<locals>.T.test_new_install) ... ok
+test_no_guard (__main__.self_test.<locals>.T.test_no_guard) ... ok
+test_parse_bad (__main__.self_test.<locals>.T.test_parse_bad) ... ok
+test_parse_empty (__main__.self_test.<locals>.T.test_parse_empty) ... ok
+test_parse_names (__main__.self_test.<locals>.T.test_parse_names) ... ok
+test_schema (__main__.self_test.<locals>.T.test_schema) ... ok
+test_symlink (__main__.self_test.<locals>.T.test_symlink) ... ok
+test_traversal (__main__.self_test.<locals>.T.test_traversal) ... ok
+test_wrong_shell (__main__.self_test.<locals>.T.test_wrong_shell) ... ok
+test_wrong_uuid (__main__.self_test.<locals>.T.test_wrong_uuid) ... ok
+test_wrong_version (__main__.self_test.<locals>.T.test_wrong_version) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.146s
+
+OK
+Recovery staged successfully. Save your work, then log out and log back in. Do not test before relogging.
+Restored backup: /tmp/tmp_dmtu9or/state/backup-qe1jr9um — log out and back in.
+ScreenToSpace schema keys: place-next-to-current

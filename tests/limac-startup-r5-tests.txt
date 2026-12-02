@@ -1,0 +1,34 @@
+test_atomic (__main__.self_test.<locals>.Tests.test_atomic) ... ok
+test_duplicate (__main__.self_test.<locals>.Tests.test_duplicate) ... ok
+test_guard_cleanup (__main__.self_test.<locals>.Tests.test_guard_cleanup) ... ok
+test_helper_syntax (__main__.self_test.<locals>.Tests.test_helper_syntax) ... ok
+test_home_cleanup (__main__.self_test.<locals>.Tests.test_home_cleanup) ... ok
+test_unknown (__main__.self_test.<locals>.Tests.test_unknown) ... ok
+test_unknown_home (__main__.self_test.<locals>.Tests.test_unknown_home) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.028s
+
+OK
+PASS first startup app moves without activation
+PASS second startup app gets separate space
+PASS existing normal desktop windows preserved
+PASS lone background app stays on its workspace
+PASS occupied target skipped
+PASS active non-home empty workspace not reused
+PASS only workspace app creates a spare
+PASS R2 startup group moves without reorder
+PASS R2 normal active workspace unaffected after input
+PASS input ends startup permanently
+PASS no new input remains active
+PASS deadline ends startup even without input
+PASS late manual enable never arms
+PASS locked session ends startup
+PASS multi-monitor bypass
+PASS static workspace bypass
+PASS one-time recovery from preexisting app focus
+PASS recovery never fights active animation
+PASS recovery never overrides intentional input
+PASS recovery does not steal ordinary app focus
+PASS randomized 100 startup sequences preserve Home
+21 JavaScript scenarios passed.

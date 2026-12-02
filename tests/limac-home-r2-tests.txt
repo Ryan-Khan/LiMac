@@ -1,0 +1,15 @@
+test_add_only_own_id (__main__.self_test.<locals>.Tests.test_add_only_own_id) ... ok
+test_disable_only_own (__main__.self_test.<locals>.Tests.test_disable_only_own) ... ok
+test_existing_different_addon (__main__.self_test.<locals>.Tests.test_existing_different_addon) ... ok
+test_existing_r1_untouched (__main__.self_test.<locals>.Tests.test_existing_r1_untouched) ... ok
+test_idempotent (__main__.self_test.<locals>.Tests.test_idempotent) ... ok
+test_metadata (__main__.self_test.<locals>.Tests.test_metadata) ... ok
+test_parse_bad (__main__.self_test.<locals>.Tests.test_parse_bad) ... ok
+test_parse_empty (__main__.self_test.<locals>.Tests.test_parse_empty) ... ok
+test_remove_disabled (__main__.self_test.<locals>.Tests.test_remove_disabled) ... ok
+test_stage (__main__.self_test.<locals>.Tests.test_stage) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.004s
+
+OK
