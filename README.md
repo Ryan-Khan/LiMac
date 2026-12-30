@@ -1,9 +1,9 @@
 <!-- rk-archival-hero -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/banner-light.svg" />
-    <img alt="LiMac (R5) — Ubuntu GNOME 50 / Wayland Workspace Toolkit" src="assets/readme/banner-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/banner-light.png" />
+    <img alt="LiMac (R5) — Ubuntu GNOME 50 / Wayland Workspace Toolkit" src="assets/readme/banner-light.png" width="100%" />
   </picture>
 </p>
 <p align="center">
