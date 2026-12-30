@@ -1,3 +1,19 @@
+<!-- rk-archival-hero -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/banner-light.svg" />
+    <img alt="LiMac (R5) — Ubuntu GNOME 50 / Wayland Workspace Toolkit" src="assets/readme/banner-light.svg" width="100%" />
+  </picture>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Baseline-R5-9b4b22.svg?style=flat-square" alt="R5" /> <img src="https://img.shields.io/badge/Target-Ubuntu%20GNOME%2050-254032.svg?style=flat-square" alt="GNOME 50 / Wayland" /> <img src="https://img.shields.io/badge/Lang-Python%203-1b2d24.svg?style=flat-square" alt="Python 3" />
+</p>
+<p align="center">
+  <a href="https://ryan-khan.github.io/"><strong>Portfolio &amp; Live Trials</strong></a> &middot; <a href="https://github.com/Ryan-Khan"><strong>@Ryan-Khan</strong></a>
+</p>
+---
+
 # LiMac — R5
 
 macOS-inspired workspace behaviour on Ubuntu GNOME 50 / Wayland. R5 is the working startup-workspace baseline: its author confirmed that signing out and back in no longer automatically sends the desktop to the rightmost workspace.
