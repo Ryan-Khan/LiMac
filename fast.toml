@@ -1,0 +1,17 @@
+[[workload]]
+name = "self-test"
+run = ["python3", "limac-recovery.py", "--self-test"]
+ignore_lines = ["^Restored backup:", "^Ran ", "^OK$", "^-+"]
+
+[[workload]]
+name = "home-test"
+run = ["python3", "limac-home-r2.py", "--self-test"]
+ignore_lines = ["^Ran "]
+
+[[workload]]
+name = "startup-test"
+run = ["python3", "limac-startup-r5.py", "--self-test"]
+
+[proof]
+runs = 7
+min_gain = "3%"
